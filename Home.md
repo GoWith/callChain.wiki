@@ -26,12 +26,12 @@ public class ExampleService {
 # 怎么接入
 添加maven依赖到项目中即可（由于目前没有上传到中央仓库，故需要自己拉代码打包）
 
-   < dependency>
+>    < dependency>
 
-      < groupId>cn.fireface.call</groupId>
+>       < groupId>cn.fireface.call</groupId>
 
-      < artifactId>web-graph</artifactId>
+>       < artifactId>web-graph</artifactId>
 
-      < version>1.0-SNAPSHOT</version>
+>       < version>1.0-SNAPSHOT</version>
 
-    < /dependency>
+>     < /dependency>
