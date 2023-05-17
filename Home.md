@@ -22,9 +22,10 @@ public class ExampleService {
     }
 }
 # 接入webgraph后视图
-访问项目域名+“callChain/index.html”即可访问视图
+访问项目域名+“callChain/index.html”即可访问视图   
+例如：localhost/callChain/index.html  
+![效果示例](https://raw.githubusercontent.com/GoWith/callChain/master/demo/vedio/img.png)
 
-例如：localhost/callChain/index.html
 # 怎么接入
 添加maven依赖到项目中即可（由于目前没有上传到中央仓库，故需要自己拉代码打包）
 
